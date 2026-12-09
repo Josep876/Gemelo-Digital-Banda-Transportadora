@@ -1,0 +1,348 @@
+{
+  "version": "nominal_lineal_1",
+  "origen_x_mm": 50.0,
+  "v_mm_s": 109.74518403026438,
+  "ecuacion": "x_nom_mm(t_s)=50+v_mm_s*t_s",
+  "tiempo_entrada_salida_s": 3.7359270351848375,
+  "barreras_esperadas_s": {
+    "entrada": 0.0,
+    "pre_soporte": 1.3212424880531743,
+    "post_soporte": 2.7791652334911596,
+    "salida": 3.7359270351848375
+  },
+  "pendientes_por_ensayo_mm_s": [
+    75.69394131953509,
+    113.26678296639636,
+    113.56597013467409,
+    116.61354387088757,
+    109.99193376874409,
+    111.02356303445836,
+    114.87979527657366,
+    117.11700717874156,
+    115.55411872236871
+  ],
+  "desviacion_entre_ensayos_mm_s": 12.989459343636975,
+  "ajuste_medio_por_ensayo": {
+    "mae_mm": 14.477261885868883,
+    "rmse_mm": 19.413314114107365,
+    "r2": 0.8911701984166354
+  },
+  "ensayos": [
+    {
+      "id": "R11",
+      "color": "ROJO",
+      "n": 48,
+      "pendiente_mm_s": 75.69394131953509,
+      "metricas": {
+        "mae_mm": 48.70096897057436,
+        "rmse_mm": 69.07426871901399,
+        "r2": 0.09948141022756962
+      },
+      "cruces_geometricos_s": {
+        "entrada": 0.0,
+        "pre_soporte": 1.9592631578925648,
+        "post_soporte": null,
+        "salida": 4.467864927806659
+      },
+      "cruces_publicados_s": {
+        "entrada": 0.2062631578919536,
+        "pre_soporte": 2.6592631578932924,
+        "salida": 4.6442631578938744
+      },
+      "salto_maximo_mm_dt_s": [
+        79.09999999999997,
+        0.125
+      ],
+      "fuente_t0": "geometrico"
+    },
+    {
+      "id": "R12",
+      "color": "ROJO",
+      "n": 49,
+      "pendiente_mm_s": 113.26678296639636,
+      "metricas": {
+        "mae_mm": 10.008042750589185,
+        "rmse_mm": 15.461112670183436,
+        "r2": 0.9865345751163738
+      },
+      "cruces_geometricos_s": {
+        "entrada": 0.0,
+        "pre_soporte": 1.4018847826118872,
+        "post_soporte": 2.377204013380833,
+        "salida": 3.7361317523063917
+      },
+      "cruces_publicados_s": {
+        "entrada": 0.2004347826114099,
+        "post_soporte": 2.7314347826104495,
+        "salida": 3.872434782610071
+      },
+      "salto_maximo_mm_dt_s": [
+        15.299999999999997,
+        0.06299999999828287
+      ],
+      "fuente_t0": "geometrico"
+    },
+    {
+      "id": "R15",
+      "color": "ROJO",
+      "n": 43,
+      "pendiente_mm_s": 113.56597013467409,
+      "metricas": {
+        "mae_mm": 9.453866450766805,
+        "rmse_mm": 12.12275928660906,
+        "r2": 0.9920729233581441
+      },
+      "cruces_geometricos_s": {
+        "entrada": 0.0,
+        "pre_soporte": 1.4682823529401503,
+        "post_soporte": 2.5342823529390444,
+        "salida": 3.578552623210271
+      },
+      "cruces_publicados_s": {
+        "entrada": 0.23828235294058686,
+        "salida": 3.738282352940587
+      },
+      "salto_maximo_mm_dt_s": [
+        11.8,
+        0.06299999999828287
+      ],
+      "fuente_t0": "geometrico"
+    },
+    {
+      "id": "A01",
+      "color": "AMARILLO",
+      "n": 47,
+      "pendiente_mm_s": 116.61354387088757,
+      "metricas": {
+        "mae_mm": 15.654964540208743,
+        "rmse_mm": 18.233413730148428,
+        "r2": 0.9821885713007222
+      },
+      "cruces_geometricos_s": {
+        "entrada": 0.0,
+        "pre_soporte": 1.3377886178859626,
+        "post_soporte": 2.4596410256417585,
+        "salida": 3.6655066666680796
+      },
+      "cruces_publicados_s": {
+        "entrada": 0.25266666666720994,
+        "post_soporte": 2.75266666666721,
+        "salida": 3.8466666666681704
+      },
+      "salto_maximo_mm_dt_s": [
+        26.400000000000006,
+        0.06300000000192085
+      ],
+      "fuente_t0": "geometrico"
+    },
+    {
+      "id": "A02",
+      "color": "AMARILLO",
+      "n": 49,
+      "pendiente_mm_s": 109.99193376874409,
+      "metricas": {
+        "mae_mm": 6.600019435400569,
+        "rmse_mm": 10.090807654656022,
+        "r2": 0.9945158887085859
+      },
+      "cruces_geometricos_s": {
+        "entrada": 0.0,
+        "pre_soporte": 1.4618603979470208,
+        "post_soporte": 2.5533421052641643,
+        "salida": 3.81417701092505
+      },
+      "cruces_publicados_s": {
+        "entrada": 0.2175921052621561,
+        "post_soporte": 2.857592105261574,
+        "salida": 3.982592105261574
+      },
+      "salto_maximo_mm_dt_s": [
+        12.299999999999997,
+        0.06199999999807915
+      ],
+      "fuente_t0": "geometrico"
+    },
+    {
+      "id": "A03",
+      "color": "AMARILLO",
+      "n": 45,
+      "pendiente_mm_s": 111.02356303445836,
+      "metricas": {
+        "mae_mm": 5.455792436913749,
+        "rmse_mm": 7.768584807997706,
+        "r2": 0.9967869342858773
+      },
+      "cruces_geometricos_s": {
+        "entrada": 0.0,
+        "pre_soporte": 1.4478457446821267,
+        "post_soporte": 2.6349499999996624,
+        "salida": 3.6905743243223696
+      },
+      "cruces_publicados_s": {
+        "entrada": 0.2382499999985157,
+        "post_soporte": 2.910250000000815,
+        "salida": 3.8782499999979336
+      },
+      "salto_maximo_mm_dt_s": [
+        8.5,
+        0.06199999999807915
+      ],
+      "fuente_t0": "geometrico"
+    },
+    {
+      "id": "V01",
+      "color": "VERDE",
+      "n": 39,
+      "pendiente_mm_s": 114.87979527657366,
+      "metricas": {
+        "mae_mm": 9.965657930598,
+        "rmse_mm": 12.271834468170146,
+        "r2": 0.9926640822444052
+      },
+      "cruces_geometricos_s": {
+        "entrada": 0.0,
+        "pre_soporte": 1.2612489959828963,
+        "post_soporte": 2.587629948364338,
+        "salida": 3.527665662651998
+      },
+      "cruces_publicados_s": {
+        "entrada": 0.19291566265019355,
+        "post_soporte": 2.8959156626515323,
+        "salida": 3.6929156626501936
+      },
+      "salto_maximo_mm_dt_s": [
+        19.700000000000017,
+        0.06199999999807915
+      ],
+      "fuente_t0": "geometrico"
+    },
+    {
+      "id": "V02",
+      "color": "VERDE",
+      "n": 39,
+      "pendiente_mm_s": 117.11700717874156,
+      "metricas": {
+        "mae_mm": 13.294050317356994,
+        "rmse_mm": 15.868012538429905,
+        "r2": 0.9865492497435395
+      },
+      "cruces_geometricos_s": {
+        "entrada": 0.0,
+        "pre_soporte": 1.2473062200988352,
+        "post_soporte": 2.5153164473704237,
+        "salida": 3.5115001594895148
+      },
+      "cruces_publicados_s": {
+        "entrada": 0.2473789473697252,
+        "post_soporte": 2.810378947368008,
+        "salida": 3.685378947368008
+      },
+      "salto_maximo_mm_dt_s": [
+        10.800000000000011,
+        0.06199999999807915
+      ],
+      "fuente_t0": "geometrico"
+    },
+    {
+      "id": "V03",
+      "color": "VERDE",
+      "n": 42,
+      "pendiente_mm_s": 115.55411872236871,
+      "metricas": {
+        "mae_mm": 11.161994140411533,
+        "rmse_mm": 13.82903315175761,
+        "r2": 0.9897381507645011
+      },
+      "cruces_geometricos_s": {
+        "entrada": 0.0,
+        "pre_soporte": 1.3462049999980081,
+        "post_soporte": 2.552980000000389,
+        "salida": 3.552980000000389
+      },
+      "cruces_publicados_s": {
+        "entrada": 0.16948000000047614,
+        "post_soporte": 2.8414799999991374,
+        "salida": 3.7014799999997194
+      },
+      "salto_maximo_mm_dt_s": [
+        11.699999999999989,
+        0.06300000000192085
+      ],
+      "fuente_t0": "geometrico"
+    }
+  ],
+  "fuentes": [
+    "R11_243025673d",
+    "R12_eb28a0475e",
+    "R15_b2ce243dc7",
+    "A01_e661cbf9a6",
+    "A02_2ccdf73061",
+    "A03_e3037ce017",
+    "V01_5f756e0c8e",
+    "V02_caaa0bde74",
+    "V03_2dcb5c64c8"
+  ],
+  "sha256_fuentes": {
+    "R11_243025673d": {
+      "metadatos": "ee0cfdf6813c980ee588f41f21aed752b072609c8b558d0346b40ebd989ab4c8",
+      "trayectoria": "11d7f547e0ddf15eaa7ecc1e7595fa26977857f613583e82ae613053a3c8c28e"
+    },
+    "R12_eb28a0475e": {
+      "metadatos": "b853f0f6f7a3e39fa6e19ac93334ad33e6be30750170d2bc05e595fd741aa658",
+      "trayectoria": "b89630c176280e603594981b57c32506b1d51458835c479a2c5784d637c23a72"
+    },
+    "R15_b2ce243dc7": {
+      "metadatos": "64f409e166e89fcbab1673adf02dc63969467d2dc82455dd88318597bed0257e",
+      "trayectoria": "5af943a4f68b164e36a0c759e614bc2809dc49ff3df865125a272f1066320714"
+    },
+    "A01_e661cbf9a6": {
+      "metadatos": "b2467673bd4ce728d3569738e66c1647a1cc7b30489e878607722d2c34f32bb4",
+      "trayectoria": "05533c5caea098682ab83b75eb8ffb68776f5286247dbe18bc9fc6dcb5036d36"
+    },
+    "A02_2ccdf73061": {
+      "metadatos": "57e5afa503cc90538e15d36cd8554f55a54288a038fbc8825b694e1a7aa6fec5",
+      "trayectoria": "0e7f358b5245e9db14986e4fe590dd5d440a0ce13638c56f53e07dcfb2adc107"
+    },
+    "A03_e3037ce017": {
+      "metadatos": "6050cb5c6e3e785f05d15f6bcdef80741cdac2a3be1049d4f7f9e1930f79059d",
+      "trayectoria": "1974d5d28b20370650a27e4a7a0446b1e39791b22532ee0b5471f3f02bac450a"
+    },
+    "V01_5f756e0c8e": {
+      "metadatos": "e3637924fd7d93975555cc8fb2887a23ea8aa3f717474f7eec22a325faa3a8b3",
+      "trayectoria": "3c70c1c1d76b05847173739cf53ffb38438bd30b55da0d1e6fa59ab7e52a1747"
+    },
+    "V02_caaa0bde74": {
+      "metadatos": "eddbe1ef521c373c010135b0c854129e7370df43b945f085e360f22e04888466",
+      "trayectoria": "90d268ef6f86b81156a992fe555519e6cc504a4b2bb42a5ff2972e6dd32c36ea"
+    },
+    "V03_2dcb5c64c8": {
+      "metadatos": "55919b0665074d542135858fad3e76265fd55aa009ba44b3fbdfc6169790457b",
+      "trayectoria": "06039c797cc9047499c1f4b8b14278b9ec4684cd500c7a8b8d6abf8060c5e56d"
+    }
+  },
+  "tipo": "ajuste_construccion; evaluacion_independiente_pendiente",
+  "tiempo": "recepcion_PC; instante_captura_fisica_desconocido",
+  "sensibilidad": {
+    "sin_ensayo_delta_mm_s": {
+      "R11": 4.256405338841162,
+      "R12": -0.4401998670164886,
+      "R15": -0.4775982630512061,
+      "A01": -0.8585449800778946,
+      "A02": -0.03084371730996338,
+      "A03": -0.159797375524235,
+      "V01": -0.6418264057886489,
+      "V02": -0.9214778935596399,
+      "V03": -0.726116836513043
+    },
+    "sin_saltos_mayores_300_mm_s_delta_mm_s": -0.00356873952976855,
+    "nota": "Sensibilidad contrafactual; no elimina muestras del ajuste oficial"
+  },
+  "comparacion_dos_tramos": {
+    "ajustable": true,
+    "t_bisagra_s": 1.3212424880531743,
+    "v_antes_mm_s": 106.82861995686619,
+    "v_despues_mm_s": 114.04418616678629,
+    "rmse_medio_por_ensayo_mm": 18.414957024030606,
+    "caracter": "exploratorio; bisagra basada en modelo lineal, sin validación independiente"
+  }
+}
