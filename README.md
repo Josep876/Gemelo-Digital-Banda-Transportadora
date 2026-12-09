@@ -57,6 +57,8 @@ B2 detecta desviaciones; no identifica por sí solo una clase de falla. Las cond
 
 ## Material para revisión
 
+- [Material de sombra digital, modelo y gráficas](05_Sombra_Digital/README.md).
+- [Código de integración disponible](06_Integracion/).
 - [Informe de avance y trazabilidad académica](04_Documentacion/Avance_Sombra_Digital_2026-12-09.md).
 - [CAD, escena histórica y documentación mecánica](01_CAD/).
 - [Firmware histórico](02_Control_ESP32/) y [visión histórica](03_Vision_Artificial/).
