@@ -2,9 +2,9 @@
 
 La sombra digital recibe observaciones del prototipo y telemetría en Python y las envía en una sola dirección a CoppeliaSim, que actúa como receptor pasivo. La cámara original es la autoridad de clasificación; Camo/iPhone supervisa posición y desplazamiento. La interfaz SCADA está implementada en Python con Tkinter/ttk y OpenCV.
 
-![SCADA: pestaña de análisis experimental](evidencias/scada/SCADA_Analisis_20261208.jpg)
+![SCADA: interfaz principal de monitoreo](evidencias/scada/SCADA_Monitoreo_20261209.webp)
 
-*Figura 1. Pestaña de análisis experimental del SCADA. Captura de la versión disponible el 8 de diciembre de 2026; no representa por sí sola una validación de todas las funciones.*
+*Figura 1. Interfaz principal del SCADA, captura del 9 de diciembre de 2026. El motor está detenido; se muestran dos recorridos completados, ningún pendiente ni anómalo y CoppeliaSim sin conexión verificada. Estos contadores corresponden a la captura, no a la campaña independiente.*
 
 ## Visualización SCADA
 
@@ -16,7 +16,11 @@ Presenta la cámara original para clasificación HSV y la imagen Camo/iPhone par
 
 ### Análisis experimental
 
-La vista contiene series para RPM solicitadas/observadas, posición longitudinal-tiempo, nominal-observado, desviaciones temporales, tiempos de tránsito e historial de fallas. La captura mostrada corresponde a una versión previa. En la primera sesión física integral se comprobó adquisición parcial, pero también se observaron entradas geométricas faltantes, recorridos pendientes, datos virtuales que podían aparecer desconocidos y pérdida de vigencia del puente. Algunas vistas están implementadas y probadas offline; su presentación y actualización continua requieren estabilización y comprobación tras recargar la interfaz.
+![Interfaz previa de adquisición del modelo nominal](evidencias/scada/SCADA_Analisis_20261208.jpg)
+
+*Figura 2. Interfaz utilizada para la adquisición de datos de construcción del modelo nominal, 8 de diciembre de 2026. Se conserva como evidencia histórica, diferenciada de la visualización principal.*
+
+La vista contiene series para RPM solicitadas/observadas, posición longitudinal-tiempo, nominal-observado, desviaciones temporales, tiempos de tránsito e historial de fallas. La figura 2 corresponde a una versión previa de adquisición. En la primera sesión física integral se comprobó adquisición parcial, pero también se observaron entradas geométricas faltantes, recorridos pendientes, datos virtuales que podían aparecer desconocidos y pérdida de vigencia del puente. Algunas vistas están implementadas y probadas offline; su presentación y actualización continua requieren estabilización y comprobación tras recargar la interfaz.
 
 ### Configuración
 

@@ -11,9 +11,11 @@ La documentación de la [versión mecánica V2.1](https://github.com/Josep876/Ge
 
 ## Visualización SCADA
 
-![Captura real de la pestaña de análisis experimental](05_Sombra_Digital/evidencias/scada/SCADA_Analisis_20261208.jpg)
+![Interfaz principal SCADA: Monitoreo](05_Sombra_Digital/evidencias/scada/SCADA_Monitoreo_20261209.webp)
 
-*Captura del 8 de diciembre de 2026, anterior a la última revisión de las vistas. Evidencia de la interfaz, no de la validación integral de sus gráficas.*
+*Captura real del 9 de diciembre de 2026. Vista principal de monitoreo: cámaras, telemetría, diagnóstico y contadores. El motor está detenido, las cámaras, ArUco y ESP32 figuran operativos y la conexión a CoppeliaSim no está verificada en esta captura. Es evidencia de la interfaz, no de desempeño diagnóstico definitivo.*
+
+[Consultar la interfaz anterior utilizada para adquirir los datos de construcción del modelo nominal](05_Sombra_Digital/evidencias/scada/SCADA_Analisis_20261208.jpg).
 
 ## Arquitectura
 
