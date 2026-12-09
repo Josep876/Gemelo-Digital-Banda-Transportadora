@@ -1,0 +1,55 @@
+{
+  "procedencia": "reproduccion_de_registro_fisico_R11; no_adquisicion_viva",
+  "simulacion_detenida": true,
+  "secuencias_enviadas": [
+    23852,
+    23857,
+    23862,
+    23867,
+    23872
+  ],
+  "secuencia_recibida": 23872,
+  "piezas_visuales": 1,
+  "tiempos_rpc_ms": [
+    14.0876,
+    100.0418,
+    119.5928,
+    108.3698,
+    104.366
+  ],
+  "mapeo": "provisional_pendiente_verificacion_fisica",
+  "fuentes": {
+    "camo": "vigente",
+    "original": "vigente",
+    "esp32": "vigente"
+  },
+  "modos_sinteticos_verificados": {
+    "observada": {
+      "secuencia": 23873,
+      "piezas_virtuales": 1,
+      "capas": {
+        "observada": 1,
+        "nominal": 0
+      },
+      "procedencia": "prueba_sintetica_de_modos; no_observacion_fisica"
+    },
+    "nominal": {
+      "secuencia": 23874,
+      "piezas_virtuales": 1,
+      "capas": {
+        "observada": 0,
+        "nominal": 1
+      },
+      "procedencia": "prueba_sintetica_de_modos; no_observacion_fisica"
+    },
+    "comparativa": {
+      "secuencia": 23875,
+      "piezas_virtuales": 2,
+      "capas": {
+        "observada": 1,
+        "nominal": 1
+      },
+      "procedencia": "prueba_sintetica_de_modos; no_observacion_fisica"
+    }
+  }
+}
