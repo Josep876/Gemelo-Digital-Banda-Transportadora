@@ -48,6 +48,17 @@ El motor y el servo se controlan en el prototipo; la representación virtual no 
 | Estabilización | Correcciones de puente, cierre por UUID, gráficas y rendimiento reportadas por Codex; falta recargar y validar físicamente la última revisión. |
 | Evaluación independiente | Campaña prevista de 150 ensayos, aún no completada. No se afirma exactitud diagnóstica definitiva. |
 
+## Cumplimiento de objetivos
+
+| Objetivo específico | Estado técnico |
+|---|---|
+| OE1 · Caracterización del prototipo | Cumplido en el alcance instrumental previsto |
+| OE2 · Representación digital automática | Implementado y probado inicialmente; validación de continuidad pendiente |
+| OE3 · Detección de desviaciones nominal–observado | Implementado con evidencia física parcial |
+| OE4 · Evaluación experimental | Preparación metodológica y piloto; campaña independiente pendiente |
+
+[Consultar matriz de cumplimiento, evidencias y condiciones de cierre](04_Documentacion/Cumplimiento_Objetivos_2026-12-09.md). Los objetivos corresponden a la propuesta académica ajustada, pendiente de aprobación formal.
+
 ## Modelo nominal a 70 RPM
 
 **x_nom(t) = 50 + 109,745184 t [mm]**, con tiempo en segundos desde el cruce geométrico de entrada. Dominio: 50–460 mm; tránsito esperado: 3,735927 s. El residual espacial es x_nom − x_obs y el temporal es t_obs − t_nom. Se conserva el modelo y los umbrales candidatos, sin reajuste con datos de evaluación.
