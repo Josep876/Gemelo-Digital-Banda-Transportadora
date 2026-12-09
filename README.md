@@ -9,6 +9,12 @@ Monitoreo de condición y detección de desviaciones temporales en una banda tra
 
 La documentación de la [versión mecánica V2.1](https://github.com/Josep876/Gemelo-Digital-Banda-Transportadora/blob/e79dcbfae1ab126e64690ba950b4b06805768fc3/README.md) corresponde a una etapa anterior; no debe interpretarse como el alcance vigente.
 
+## Visualización SCADA
+
+![Captura real de la pestaña de análisis experimental](05_Sombra_Digital/evidencias/scada/SCADA_Analisis_20261208.jpg)
+
+*Captura del 8 de diciembre de 2026, anterior a la última revisión de las vistas. Evidencia de la interfaz, no de la validación integral de sus gráficas.*
+
 ## Arquitectura
 
 ```mermaid
@@ -57,7 +63,10 @@ B2 detecta desviaciones; no identifica por sí solo una clase de falla. Las cond
 
 ## Material para revisión
 
-- [Material de sombra digital, modelo y gráficas](05_Sombra_Digital/README.md).
+- [Visualización SCADA y gráficas de construcción](05_Sombra_Digital/README.md).
+- [Modelo nominal: ecuación, residuales y umbrales](05_Sombra_Digital/modelo/README_modelo_nominal.md).
+- [Metodología de detección B1, B2 y B1+B2](05_Sombra_Digital/diagnostico/README_deteccion_fallas.md).
+- [Plan de documentación estadística y evaluación](05_Sombra_Digital/estadistica/PLAN_DOCUMENTACION_ESTADISTICA.md).
 - [Código de integración disponible](06_Integracion/).
 - [Informe de avance y trazabilidad académica](04_Documentacion/Avance_Sombra_Digital_2026-12-09.md).
 - [CAD, escena histórica y documentación mecánica](01_CAD/).
