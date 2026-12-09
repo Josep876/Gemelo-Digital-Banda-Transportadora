@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "fase_activa": "F01-F02",
+  "f01": {
+    "sin_progreso_s": 2.0,
+    "tolerancia_posicion_mm": 5.0,
+    "semiancho_banda_mm": 50.0,
+    "margen_lateral_mm": 5.0,
+    "salida_x_mm": 440.0,
+    "oclusion_x_mm": [
+      210.0,
+      345.0
+    ],
+    "margen_occlusion_mm": 20.0,
+    "desviador_desde_x_mm": 355.0
+  },
+  "f08": {
+    "sin_imagen_s": 1.5
+  },
+  "f01_c": {
+    "margen_mm": 5.0,
+    "confirmaciones": 3,
+    "roi_lateral_extra_mm": 40.0,
+    "excluir_desde_x_mm": 355.0
+  },
+  "f02": {
+    "desviacion_s": 1.0,
+    "margen_mm": 5.0,
+    "salida_confirmaciones": 3,
+    "desaparicion_s": 5.0
+  },
+  "f01_b": {
+    "pre_soporte_x_mm": 195.0,
+    "desaparicion_s": 4.0,
+    "ventana_reaparicion_s": 10.0,
+    "salida_x_mm": 460.0,
+    "zona_salida_sin_alarma_x_mm": 440.0
+  },
+  "rpm": {
+    "caida_rpm": 20.0,
+    "persistencia_s": 3.0,
+    "estabilizacion_s": 2.0,
+    "histeresis_recuperacion_rpm": 5.0,
+    "max_intervalo_muestras_s": 0.5
+  },
+  "nota": "Parámetros iniciales configurables; no validados como umbrales de diagnóstico definitivo."
+}
