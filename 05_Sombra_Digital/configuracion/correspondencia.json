@@ -1,0 +1,11 @@
+{
+  "estado": "provisional_pendiente_verificacion_fisica",
+  "fuente": "Manifiesto.json CAD V2.1; origen ArUco definido en Fase 3.2.2",
+  "origen_fisico": "centro banda, extremo perfil lado motor; X hacia desviador; Y hacia IDs impares",
+  "origen_escena_m": [-0.26312589894, -0.02160376423, 0.14415576341],
+  "x_escena_por_x_fisica": 0.001,
+  "y_escena_por_y_fisica": -0.001,
+  "altura_visual_m": 0.012,
+  "nota_altura": "altura del icono de visualizacion, no altura fisica medida de pieza",
+  "advertencia": "No se ha verificado la correspondencia del origen fisico con el extremo CAD ni el signo Y. No se escala a la longitud CAD de 552 mm."
+}
